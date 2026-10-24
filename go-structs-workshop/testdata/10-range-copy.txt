@@ -1,0 +1,3 @@
+Before: 10
+After range copy: 10
+After index update: 15

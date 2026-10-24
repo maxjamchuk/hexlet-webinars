@@ -1,0 +1,2 @@
+Product: Coffee, price=450, stock=10
+After update: Coffee, stock=15

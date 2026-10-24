@@ -1,0 +1,2 @@
+Equal: true
+After stock change: false

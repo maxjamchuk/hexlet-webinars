@@ -1,0 +1,1 @@
+{"name":"Coffee","price":450,"stock":10}

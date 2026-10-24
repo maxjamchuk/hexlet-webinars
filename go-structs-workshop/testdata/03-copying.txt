@@ -1,0 +1,2 @@
+Original stock: 10
+Copy stock: 3

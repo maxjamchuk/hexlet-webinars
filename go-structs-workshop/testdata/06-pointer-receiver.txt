@@ -1,0 +1,2 @@
+Before: 10
+After pointer receiver: 15

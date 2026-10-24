@@ -1,0 +1,3 @@
+Label: Coffee (450 KZT)
+Before: 10
+After value receiver: 10

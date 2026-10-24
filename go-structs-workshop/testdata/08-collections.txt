@@ -1,0 +1,3 @@
+Coffee: 10
+Tea: 4
+Lookup Tea: 4

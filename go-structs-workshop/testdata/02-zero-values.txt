@@ -1,0 +1,2 @@
+Zero product: name="" price=0 stock=0
+Partial product: name="Coffee" price=450 stock=0

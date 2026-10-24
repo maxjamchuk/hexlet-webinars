@@ -1,0 +1,2 @@
+Created: Coffee, stock=0
+After restock: Coffee, stock=10
